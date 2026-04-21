@@ -1,0 +1,39 @@
+/* Základ stránky */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* Hlavička */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Nadpisy */
+h1, h2 {
+  color: #333;
+}
+
+/* Tabulka */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Buňky */
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: center;
+}
+
+/* Hlavička tabulky */
+thead {
+  background-color: lightgray;
+}
+
+/* Jednoduché střídání řádků */
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
